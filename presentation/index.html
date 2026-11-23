@@ -98,6 +98,7 @@ b.u, .u { color: var(--up); } b.d, .d { color: var(--down); } .muted { color: va
 .er-wrap img { height: 100%; max-height: 460px; width: auto; max-width: 100%; object-fit: contain; }
 
 .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+ul.lessons { font-size: 24px; gap: 18px; max-width: 1000px; margin-top: 12px; }
 .cols2.tight { gap: 24px; align-items: center; margin-top: 16px; }
 li.exc { list-style: none; margin-left: -20px; background: rgba(0,0,0,.22); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 3px; padding: 12px 16px; }
 
@@ -391,27 +392,14 @@ Queries that need all 41 M rows (Q04, Q09, Q12) still scan the whole table.</p>
 <section class="slide last">
   <nav class="topnav"><span class="brand">PROJECT&nbsp;B</span><span class="">DATA</span><span class="">MODEL</span><span class="">LOAD</span><span class="">SQL</span><span class="">DASHBOARD</span><span class="on">Q&amp;A</span><span class="who">Odei Fernández Rodríguez</span></nav>
   <div class="prompt"><span class="db">steam=#</span> \q</div>
-  <h2>How AI was used, and what I learned</h2>
+  <h2>What I learned</h2>
   
-<div class="cols2">
-  <div>
-    <h3>AI adoption</h3>
-    <ul>
-      <li>Claude Code drafted the profiling queries, schema, ETL, queries, app and report.</li>
-      <li>Every output was checked: row counts against the files, query samples by hand, plans with EXPLAIN, the app with AppTest and bad inputs.</li>
-      <li>Full table in section 7 of the report.</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Lessons</h3>
-    <ul>
-      <li>Profile first: the duplicates and the price placeholder only appear when you count.</li>
-      <li>One transaction makes a 9-minute load safe to fail.</li>
-      <li>An FK constraint does not create an index.</li>
-      <li>Big sorts need memory limits: a 1 GB <code>work_mem</code> per worker filled the laptop's RAM once.</li>
-    </ul>
-  </div>
-</div>
+<ul class="lessons">
+  <li>Profile first: the duplicates and the price placeholder only appear when you count.</li>
+  <li>One transaction makes a 9-minute load safe to fail.</li>
+  <li>An FK constraint does not create an index.</li>
+  <li>Big sorts need memory limits: a 1 GB <code>work_mem</code> per worker filled the laptop's RAM once.</li>
+</ul>
 <p class="thanks">Thank you · questions?</p>
 </section>
 </div></div>

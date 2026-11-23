@@ -437,26 +437,13 @@ S.append(slide("streamlit run app/app.py", "The dashboard: SQL in, charts out", 
   </div>
 </div>"""))
 
-S.append(slide("\\q", "How AI was used, and what I learned", """
-<div class="cols2">
-  <div>
-    <h3>AI adoption</h3>
-    <ul>
-      <li>Claude Code drafted the profiling queries, schema, ETL, queries, app and report.</li>
-      <li>Every output was checked: row counts against the files, query samples by hand, plans with EXPLAIN, the app with AppTest and bad inputs.</li>
-      <li>Full table in section 7 of the report.</li>
-    </ul>
-  </div>
-  <div>
-    <h3>Lessons</h3>
-    <ul>
-      <li>Profile first: the duplicates and the price placeholder only appear when you count.</li>
-      <li>One transaction makes a 9-minute load safe to fail.</li>
-      <li>An FK constraint does not create an index.</li>
-      <li>Big sorts need memory limits: a 1 GB <code>work_mem</code> per worker filled the laptop's RAM once.</li>
-    </ul>
-  </div>
-</div>
+S.append(slide("\\q", "What I learned", """
+<ul class="lessons">
+  <li>Profile first: the duplicates and the price placeholder only appear when you count.</li>
+  <li>One transaction makes a 9-minute load safe to fail.</li>
+  <li>An FK constraint does not create an index.</li>
+  <li>Big sorts need memory limits: a 1 GB <code>work_mem</code> per worker filled the laptop's RAM once.</li>
+</ul>
 <p class="thanks">Thank you · questions?</p>""", "last"))
 
 SLIDES = "\n".join(S)
@@ -552,6 +539,7 @@ b.u, .u { color: var(--up); } b.d, .d { color: var(--down); } .muted { color: va
 .er-wrap img { height: 100%; max-height: 460px; width: auto; max-width: 100%; object-fit: contain; }
 
 .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+ul.lessons { font-size: 24px; gap: 18px; max-width: 1000px; margin-top: 12px; }
 .cols2.tight { gap: 24px; align-items: center; margin-top: 16px; }
 li.exc { list-style: none; margin-left: -20px; background: rgba(0,0,0,.22); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 3px; padding: 12px 16px; }
 
