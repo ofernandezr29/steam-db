@@ -7,6 +7,7 @@ Relational database application on real data. Odei Fernández Rodríguez (single
 | | |
 |---|---|
 | 🎞️ **Presentation** | **[ofernandezr29.github.io/steam-db](https://ofernandezr29.github.io/steam-db/)**. Use ← → to move and F for full screen. The source is [`presentation/index.html`](presentation/index.html) |
+| 📈 **Visualization** | [`visualization/`](visualization/): the Streamlit dashboard, a screenshot of every tab and how to run it. **[Download it as a zip](visualization/Project_B_Visualization.zip?raw=1)** |
 | 📄 **Report (PDF)** | [`report/Project_B_Report.pdf`](report/Project_B_Report.pdf) |
 | 💻 **Repository** | [github.com/ofernandezr29/steam-db](https://github.com/ofernandezr29/steam-db) |
 | 📊 **Dataset** | [Game Recommendations on Steam](https://www.kaggle.com/datasets/antonkozyriev/game-recommendations-on-steam), by Anton Kozyriev on Kaggle (CC0 1.0) |
