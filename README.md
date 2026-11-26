@@ -13,6 +13,17 @@ Relational database application on real data. Odei Fernández Rodríguez (single
 | 📊 **Dataset** | [Game Recommendations on Steam](https://www.kaggle.com/datasets/antonkozyriev/game-recommendations-on-steam), by Anton Kozyriev on Kaggle (CC0 1.0) |
 | 🧾 **Effort log** | [`EFFORT_LOG.md`](EFFORT_LOG.md) |
 
+## Open the dashboard
+
+With the database already loaded:
+
+```bash
+cd ~/Proyectos/steam-db
+.venv/bin/streamlit run app/app.py     # opens http://localhost:8501 · Ctrl+C to stop
+```
+
+If PostgreSQL is not running: `sudo systemctl start postgresql`. From zero, run `scripts/setup.sh` first (see [Run](#run)).
+
 The dataset has four files: 50,872 games, 14.3 M users and 41.2 M reviews.
 The raw data is **not** committed. `scripts/download_data.sh` downloads it into `data/`.
 
